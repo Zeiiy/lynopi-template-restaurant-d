@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{nom}} — {{type_activite}} {{commune}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="navbar__logo">{{nom}}</a>
+    <a href="tel:{{telephone}}" class="navbar__reserve">Réserver</a>
+    <button class="navbar__burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Full-screen nav overlay -->
+  <nav class="nav-overlay" id="navOverlay">
+    <ul class="nav-overlay__links">
+      <li><a href="#intro">Notre histoire</a></li>
+      <li><a href="#plats">La Carte</a></li>
+      <li><a href="#ambiance">Galerie</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#infos">Infos</a></li>
+      <li class="nav-overlay__cta"><a href="tel:{{telephone}}">Réserver</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO — Art-deco framed hero -->
+  <section class="hero" id="hero">
+    <div class="hero__frame">
+      <div class="hero__deco-top"></div>
+      <span class="hero__badge">{{type_activite}} &middot; {{commune}}</span>
+      <h1 class="hero__title">{{nom}}</h1>
+      <p class="hero__subtitle">{{hero_subtitle}}</p>
+      <div class="hero__trust">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#7A2E3F" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <span>{{note_google}}/5 — {{nb_avis}} avis</span>
+      </div>
+      <div class="hero__deco-bottom"></div>
+    </div>
+    <div class="hero__image">
+      <img src="{{hero_photo}}" alt="{{nom}} — {{type_activite}}">
+    </div>
+  </section>
+
+  <!-- Decorative divider -->
+  <div class="deco-divider">
+    <span class="deco-divider__line"></span>
+    <span class="deco-divider__diamond"></span>
+    <span class="deco-divider__line"></span>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="intro__left reveal-left">
+      <span class="intro__number">01</span>
+      <span class="intro__label">Notre histoire</span>
+    </div>
+    <div class="intro__right reveal-right">
+      <p class="intro__text">{{about_text}}</p>
+      <blockquote class="intro__quote">
+        <p>"{{avis_1_text}}"</p>
+        <cite>— {{avis_1_nom}}</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <div class="deco-divider">
+    <span class="deco-divider__line"></span>
+    <span class="deco-divider__diamond"></span>
+    <span class="deco-divider__line"></span>
+  </div>
+
+  <!-- PLATS — Classic bistro cards -->
+  <section class="plats" id="plats">
+    <div class="plats__header reveal-up">
+      <span class="plats__number">02</span>
+      <span class="plats__label">La Carte</span>
+    </div>
+    <div class="plats__grid">
+      <div class="plats__card reveal-left">
+        <div class="plats__card-img"><img src="{{menu_photo_1}}" alt="Entrées" loading="lazy"></div>
+        <div class="plats__card-border"></div>
+        <span class="plats__card-name">Entrées</span>
+      </div>
+      <div class="plats__card reveal-right">
+        <div class="plats__card-img"><img src="{{menu_photo_2}}" alt="Plats" loading="lazy"></div>
+        <div class="plats__card-border"></div>
+        <span class="plats__card-name">Plats</span>
+      </div>
+      <div class="plats__card reveal-left">
+        <div class="plats__card-img"><img src="{{menu_photo_3}}" alt="Desserts" loading="lazy"></div>
+        <div class="plats__card-border"></div>
+        <span class="plats__card-name">Desserts</span>
+      </div>
+      <div class="plats__card reveal-right">
+        <div class="plats__card-img"><img src="{{menu_photo_4}}" alt="Boissons" loading="lazy"></div>
+        <div class="plats__card-border"></div>
+        <span class="plats__card-name">Boissons</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="deco-divider">
+    <span class="deco-divider__line"></span>
+    <span class="deco-divider__diamond"></span>
+    <span class="deco-divider__line"></span>
+  </div>
+
+  <!-- AMBIANCE — Gallery -->
+  <section class="ambiance" id="ambiance">
+    <div class="ambiance__header reveal-up">
+      <span class="ambiance__number">03</span>
+      <span class="ambiance__label">Ambiance</span>
+    </div>
+    <div class="ambiance__grid">
+      <div class="ambiance__img ambiance__img--tall reveal-left">
+        <img src="{{gallery_1}}" alt="Ambiance {{nom}}" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-right">
+        <img src="{{gallery_2}}" alt="Intérieur {{nom}}" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-right">
+        <img src="{{gallery_3}}" alt="Cuisine {{nom}}" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-left">
+        <img src="{{gallery_4}}" alt="Terrasse {{nom}}" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-left">
+        <img src="{{gallery_5}}" alt="Détails {{nom}}" loading="lazy">
+      </div>
+      <div class="ambiance__img ambiance__img--tall reveal-right">
+        <img src="{{gallery_6}}" alt="Plat {{nom}}" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <div class="deco-divider">
+    <span class="deco-divider__line"></span>
+    <span class="deco-divider__diamond"></span>
+    <span class="deco-divider__line"></span>
+  </div>
+
+  <!-- AVIS -->
+  <section class="avis" id="avis">
+    <div class="avis__main reveal-up">
+      <blockquote class="avis__giant">
+        <p>"{{avis_1_text}}"</p>
+        <cite>{{avis_1_nom}}</cite>
+      </blockquote>
+    </div>
+    <div class="avis__secondary">
+      <blockquote class="avis__small reveal-left">
+        <p>"{{avis_2_text}}"</p>
+        <cite>{{avis_2_nom}}</cite>
+      </blockquote>
+      <blockquote class="avis__small reveal-right">
+        <p>"{{avis_3_text}}"</p>
+        <cite>{{avis_3_nom}}</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <div class="deco-divider">
+    <span class="deco-divider__line"></span>
+    <span class="deco-divider__diamond"></span>
+    <span class="deco-divider__line"></span>
+  </div>
+
+  <!-- INFOS -->
+  <section class="infos" id="infos">
+    <div class="infos__grid">
+      <div class="infos__horaires reveal-left">
+        <span class="infos__number">05</span>
+        <span class="infos__label">Horaires</span>
+        <table class="infos__table">
+          <tbody>
+            <tr data-day="1"><td>Lundi</td><td>{{horaires_lundi}}</td></tr>
+            <tr data-day="2"><td>Mardi</td><td>{{horaires_mardi}}</td></tr>
+            <tr data-day="3"><td>Mercredi</td><td>{{horaires_mercredi}}</td></tr>
+            <tr data-day="4"><td>Jeudi</td><td>{{horaires_jeudi}}</td></tr>
+            <tr data-day="5"><td>Vendredi</td><td>{{horaires_vendredi}}</td></tr>
+            <tr data-day="6"><td>Samedi</td><td>{{horaires_samedi}}</td></tr>
+            <tr data-day="0"><td>Dimanche</td><td>{{horaires_dimanche}}</td></tr>
+          </tbody>
+        </table>
+        <p class="infos__address">{{adresse}}, {{code_postal}} {{commune}}</p>
+      </div>
+      <div class="infos__map reveal-right">
+        <iframe src="{{maps_embed_url}}" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation de {{nom}}"></iframe>
+      </div>
+    </div>
+    <div class="infos__actions">
+      <a href="tel:{{telephone}}" class="infos__link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Appeler <span class="infos__link-arrow">&rarr;</span>
+      </a>
+      <a href="https://wa.me/{{whatsapp_number}}" class="infos__link" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp <span class="infos__link-arrow">&rarr;</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination={{latitude}},{{longitude}}" class="infos__link" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Y aller <span class="infos__link-arrow">&rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="deco-divider">
+      <span class="deco-divider__line"></span>
+      <span class="deco-divider__diamond"></span>
+      <span class="deco-divider__line"></span>
+    </div>
+    <div class="footer__inner">
+      <span class="footer__name">{{nom}}</span>
+      <span class="footer__address">{{adresse}}, {{code_postal}} {{commune}}</span>
+      <span class="footer__credit">Site par <a href="https://lynopi.com" target="_blank" rel="noopener">Lynopi</a></span>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:{{telephone}}" class="mobile-cta__btn mobile-cta__btn--call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Appeler</span>
+    </a>
+    <a href="https://wa.me/{{whatsapp_number}}" class="mobile-cta__btn mobile-cta__btn--wa" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination={{latitude}},{{longitude}}" class="mobile-cta__btn mobile-cta__btn--map" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Y aller</span>
+    </a>
+  </div>
+
+  <script>
+    (function() {
+      'use strict';
+      var burger = document.getElementById('burgerBtn');
+      var overlay = document.getElementById('navOverlay');
+      var overlayLinks = overlay.querySelectorAll('a');
+      burger.addEventListener('click', function() {
+        var isOpen = overlay.classList.toggle('is-open');
+        burger.classList.toggle('is-open');
+        burger.setAttribute('aria-expanded', isOpen);
+        document.body.classList.toggle('menu-open', isOpen);
+      });
+      overlayLinks.forEach(function(link) {
+        link.addEventListener('click', function() {
+          overlay.classList.remove('is-open');
+          burger.classList.remove('is-open');
+          burger.setAttribute('aria-expanded', 'false');
+          document.body.classList.remove('menu-open');
+        });
+      });
+      var navbar = document.getElementById('navbar');
+      var lastScroll = 0;
+      window.addEventListener('scroll', function() {
+        var s = window.pageYOffset;
+        navbar.classList.toggle('is-scrolled', s > 80);
+        if (s > 300) navbar.classList.toggle('is-hidden', s > lastScroll);
+        lastScroll = s;
+      }, { passive: true });
+      var today = new Date().getDay();
+      document.querySelectorAll('.infos__table tr[data-day]').forEach(function(row) {
+        if (parseInt(row.getAttribute('data-day')) === today) row.classList.add('is-today');
+      });
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var reveals = document.querySelectorAll('.reveal-left, .reveal-right, .reveal-up');
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.1, rootMargin: '0px 0px -80px 0px' });
+        reveals.forEach(function(el) { obs.observe(el); });
+      } else {
+        reveals.forEach(function(el) { el.classList.add('is-visible'); });
+      }
+      document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+        a.addEventListener('click', function(e) {
+          var id = this.getAttribute('href'); if (id === '#') return;
+          var t = document.querySelector(id); if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 100, behavior: 'smooth' }); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
